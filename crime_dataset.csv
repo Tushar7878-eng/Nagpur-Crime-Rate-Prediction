@@ -1,0 +1,51 @@
+Year,Month,Area,Crime_Type,Crime_Count
+2022,January,Sitabuldi,Theft,25
+2022,January,Dharampeth,Robbery,18
+2022,January,Sadar,Assault,20
+2022,February,Manish Nagar,Burglary,15
+2022,February,Civil Lines,Theft,28
+2022,March,Trimurti Nagar,Vehicle Theft,22
+2022,March,Lakadganj,Fraud,12
+2022,April,Jaripatka,Assault,19
+2022,April,Ajni,Robbery,16
+2022,May,Mankapur,Theft,30
+2023,January,Sitabuldi,Theft,27
+2023,January,Dharampeth,Robbery,20
+2023,February,Sadar,Assault,24
+2023,February,Manish Nagar,Burglary,17
+2023,March,Civil Lines,Theft,31
+2023,March,Trimurti Nagar,Vehicle Theft,25
+2023,April,Lakadganj,Fraud,14
+2023,April,Jaripatka,Assault,21
+2023,May,Ajni,Robbery,18
+2023,May,Mankapur,Theft,33
+2024,January,Sitabuldi,Theft,29
+2024,January,Dharampeth,Robbery,22
+2024,February,Sadar,Assault,26
+2024,February,Manish Nagar,Burglary,19
+2024,March,Civil Lines,Theft,35
+2024,March,Trimurti Nagar,Vehicle Theft,28
+2024,April,Lakadganj,Fraud,16
+2024,April,Jaripatka,Assault,23
+2024,May,Ajni,Robbery,20
+2024,May,Mankapur,Theft,36
+2025,January,Sitabuldi,Theft,32
+2025,January,Dharampeth,Robbery,24
+2025,February,Sadar,Assault,28
+2025,February,Manish Nagar,Burglary,21
+2025,March,Civil Lines,Theft,38
+2025,March,Trimurti Nagar,Vehicle Theft,31
+2025,April,Lakadganj,Fraud,18
+2025,April,Jaripatka,Assault,25
+2025,May,Ajni,Robbery,22
+2025,May,Mankapur,Theft,40
+2026,January,Sitabuldi,Theft,34
+2026,January,Dharampeth,Robbery,26
+2026,February,Sadar,Assault,30
+2026,February,Manish Nagar,Burglary,23
+2026,March,Civil Lines,Theft,42
+2026,March,Trimurti Nagar,Vehicle Theft,34
+2026,April,Lakadganj,Fraud,20
+2026,April,Jaripatka,Assault,27
+2026,May,Ajni,Robbery,24
+2026,May,Mankapur,Theft,44
